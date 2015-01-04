@@ -1,6 +1,6 @@
 #SpeakR Wiki
 
 ##Table of Contents
-* Class Documentation
+* [[SpeakR Class Documentation|SpeakR Class Documentation]]
 
 

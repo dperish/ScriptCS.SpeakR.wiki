@@ -1,7 +1,3 @@
-# ScriptPack.SpeakR
-
-A script pack for ScriptCS that exposes the text-to-speech methods from the System.Speech library.  
-
 Unless otherwise noted, all methods in the SpeakR class return a reference to the class so that the calls can be chained in a fluent way.
 
 ---

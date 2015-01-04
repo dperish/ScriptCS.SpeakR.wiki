@@ -1,6 +1,6 @@
 # ScriptPack.SpeakR
 ---
-##### SpeakR.Speak(System.String)
+##### SpeakR.Speak(System.String prompt)
 Synchronously speaks the contents of a string.
 
 |Name | Description |
@@ -8,7 +8,7 @@ Synchronously speaks the contents of a string.
 |prompt: |The text to speak.|
 
 ---
-##### SpeakR.SpeakWrite(System.String)
+##### SpeakR.SpeakWrite(System.String prompt)
 Synchronously speaks and writes out the string contents to the console.
 
 |Name | Description |
@@ -16,7 +16,7 @@ Synchronously speaks and writes out the string contents to the console.
 |prompt: |The text to speak.|
 
 ---
-##### SpeakR.SetOutputToWaveFile(System.String)
+##### SpeakR.SetOutputToWaveFile(System.String path)
 Configures the SpeechSynthesizer object to append output to a file that contains Waveform format audio.
 
 |Name | Description |
@@ -30,7 +30,7 @@ Returns all of the installed speech synthesis (text-to-speech) voices.
 Returns: Returns a read-only collection of the voices currently installed on the system.
 
 ---
-##### SpeakR.SelectVoice(System.String)
+##### SpeakR.SelectVoice(System.String name)
 Selects a specific voice by name.
 
 |Name | Description |
@@ -43,7 +43,7 @@ Selects a specific voice by name.
 Selects a voice with specific characteristics.
 
 ---
-##### SpeakR.Rate(System.Int32)
+##### SpeakR.Rate(System.Int32 rate)
 
 Sets the speaking rate of the SpeechSynthesizer object.
 
@@ -53,7 +53,7 @@ Sets the speaking rate of the SpeechSynthesizer object.
 
 
 ---
-##### SpeakR.Volume(System.Int32)
+##### SpeakR.Volume(System.Int32 volume)
 
  Sets the output volume of the SpeechSynthesizer object.
 
@@ -63,49 +63,49 @@ Sets the speaking rate of the SpeechSynthesizer object.
 
 
 ---
-##### SpeakR.Gender(System.Speech.Synthesis.VoiceGender)
+##### SpeakR.Gender(System.Speech.Synthesis.VoiceGender gender)
 
  Sets the gender of the SpeechSynthesizer object with a VoiceGender enumeration.
 
 
 
 ---
-##### SpeakR.Gender(System.String)
+##### SpeakR.Gender(System.String gender)
 
  Sets the gender of the SpeechSynthesizer object by parsing a string into a VoiceGender enumeration.
 
 
 
 ---
-##### SpeakR.Age(System.Speech.Synthesis.VoiceAge)
+##### SpeakR.Age(System.Speech.Synthesis.VoiceAge age)
 
  Sets the age of the SpeechSynthesizer object with a VoiceAge enumeration.
 
 
 
 ---
-##### SpeakR.Age(System.String)
+##### SpeakR.Age(System.String age)
 
  Sets the age of the SpeechSynthesizer object by parsing a string into a VoiceAge enumeration.
 
 
 
 ---
-##### SpeakR.VoiceAlternate(System.Int32)
+##### SpeakR.VoiceAlternate(System.Int32 alternate)
 
  Sets the position of the voice to select from the installed voices.
 
 
 
 ---
-##### SpeakR.Culture(System.Globalization.CultureInfo)
+##### SpeakR.Culture(System.Globalization.CultureInfo culture)
 
  Sets the culture of the SpeechSynthesizer object to a System.Globalization.CultureInfo selection.
 
 
 
 ---
-##### SpeakR.Culture(System.String)
+##### SpeakR.Culture(System.String ieftLanguageTag)
 
  Sets the culture of the SpeechSynthesizer object by parsing a string into a CultureInfo object.
 
